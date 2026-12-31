@@ -101,6 +101,8 @@ h2{font-family:var(--serif);font-size:clamp(2rem,5vw,2.7rem);line-height:1.35;fo
 .ending{margin-top:1.6em}
 .ending p{text-wrap:balance}
 .ending .sign{font:italic 600 1.45rem/1.5 Lora,"Times New Roman",serif;color:var(--blue);margin-top:.25em}
+.ending .dinner{margin:1.6em 0 .8em}
+.dinner b{color:var(--blue);font-weight:600}
 .calendar{display:inline-block;margin-top:1.1em;padding:.6em 1.7em;border-radius:99px;border:1.5px solid var(--blue);color:var(--blue);font-weight:600;text-decoration:none;transition:background .2s,color .2s}
 .calendar:hover{background:var(--blue);color:#fff}
 .calendar:focus-visible{outline:3px solid var(--gold-deep);outline-offset:3px}
